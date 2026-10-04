@@ -1,0 +1,12 @@
+name=input('мое имя:')
+surname=input('моя фамилия:')
+gorod=input('мой город:')
+group=input('моя группа:')
+age=int(input('возраст:'))
+predmet=input('любимый предмет:')
+vrem=float(input('время подготовки в неделю:'))
+print(f'мои имя и фамилия:{name} {surname}')
+print(f'мой возраст через 4 года:{age+4}')
+print(f'количество подготовки за четыре недели:{vrem*4:.2f}')
+print(f'среднее время подготовки:{vrem/7:.2f}')
+
